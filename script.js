@@ -1,7 +1,8 @@
 const computer = document.querySelector('.computer');
 const motion = matchMedia('(prefers-reduced-motion: no-preference)');
-const links = [...document.querySelectorAll('nav a')];
+const links = [...document.querySelectorAll('nav a, .talk')];
 const sections = links.map(link => document.querySelector(link.hash));
+const header = document.querySelector('header');
 
 if ('IntersectionObserver' in window && motion.matches) {
   const observer = new IntersectionObserver(entries => {
@@ -19,13 +20,20 @@ if ('IntersectionObserver' in window && motion.matches) {
 }
 
 let pending = false;
+let current = links[0];
 function refresh() {
   pending = false;
-  const active = sections.findLastIndex(section => section.getBoundingClientRect().top <= innerHeight * .35);
-  links.forEach((link, index) => {
-    if (index === active) link.setAttribute('aria-current', 'location');
-    else link.removeAttribute('aria-current');
-  });
+  const marker = Math.max(header.offsetHeight + 24, innerHeight * .35);
+  const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 1;
+  let index = sections.length - 1;
+  while (!atEnd && index > 0 && sections[index].getBoundingClientRect().top > marker) {
+    index--;
+  }
+  if (current !== links[index]) {
+    current.removeAttribute('aria-current');
+    current = links[index];
+    current.setAttribute('aria-current', 'location');
+  }
   if (motion.matches) {
     computer.style.setProperty('--shift', Math.min(scrollY * .08, 40) + 'px');
   }
@@ -39,5 +47,5 @@ function scheduleRefresh() {
 
 window.addEventListener('scroll', scheduleRefresh, { passive: true });
 window.addEventListener('resize', scheduleRefresh);
-motion.addEventListener('change', scheduleRefresh);
+motion.addEventListener?.('change', scheduleRefresh);
 refresh();
