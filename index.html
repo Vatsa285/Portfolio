@@ -41,95 +41,248 @@
             <a href="Shreevatsa_G_Uppalli_1BM23IS234_.pdf" class="btn" download>Download resume <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></a>
           </div>
         </div>
-        <img class="computer" src="computer.svg" width="560" height="485" alt="A vintage computer with an orange pixel smile">
+        <div class="computer">
+          <img src="computer.svg" width="560" height="485" alt="A vintage computer with an orange pixel smile">
+        </div>
       </section>
       <section class="stats" aria-label="Highlights">
         <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3 10 21"/></svg><strong>600+</strong>LeetCode problems</div>
-        <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3zM3 11h18"/></svg><strong>4</strong>Featured projects</div>
+        <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3zM3 11h18"/></svg><strong>7</strong>Featured projects</div>
         <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v8"/></svg><strong>9.004</strong>Current CGPA</div>
         <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v15H3zM7 3v6m10-6v6M3 12h18"/></svg><strong>2027</strong>Graduation year</div>
       </section>
-      <section id="projects" class="card section projects-section">
-        <div class="projects-sticky">
-          <h2>Selected projects<span>.</span></h2>
-          <div class="project-stage">
-          <article class="project project-panel">
-            <div class="project-top">
-              <span class="project-tag">AI / Computer Vision</span>
-              <h3>Deepfake Detection</h3>
-            </div>
-            <p>
-              Built an end-to-end deepfake detection system using EfficientNet-B2
-              and YOLOv10L-Face for frame-level binary classification, reaching an
-              AUC of 0.9503 on FaceForensics++.
-            </p>
-            <div class="chips compact">
-              <span>Python</span>
-              <span>PyTorch</span>
-              <span>OpenCV</span>
-              <span>FFmpeg</span>
-              <span>scikit-learn</span>
-            </div>
-            <a class="repo-link" href="https://github.com/Vatsa285/Deepfake-Detection" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </article>
-
-          <article class="project project-panel">
-            <div class="project-top">
-              <span class="project-tag">Full Stack / AI</span>
-              <h3>Live Emotion Detection Using AI</h3>
-            </div>
-            <p>
-              Developed a full-stack speech emotion recognition app with a
-              FastAPI backend and React frontend for browser-based audio
-              recording and confidence-scored predictions.
-            </p>
-            <div class="chips compact">
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>React</span>
-              <span>Wav2Vec2</span>
-            </div>
-            <a class="repo-link" href="https://github.com/Vatsa285/Emotion-Detection" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </article>
-
-          <article class="project project-panel">
-            <div class="project-top">
-              <span class="project-tag">Automation</span>
-              <h3>Heading and Title Extraction from PDF</h3>
-            </div>
-            <p>
-              Built a Dockerized tool to extract titles and hierarchical headings
-              (H1-H3) from PDFs using font-based heuristics and layout analysis.
-            </p>
-            <div class="chips compact">
-              <span>Python</span>
-              <span>PyMuPDF</span>
-              <span>Docker</span>
-            </div>
-            <a class="repo-link" href="https://github.com/SuchitKS/adobe-hackathon-challenge-1a" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </article>
-
-          <article class="project project-panel">
-            <div class="project-top">
-              <span class="project-tag">Marketplace</span>
-              <h3>Easy Trade</h3>
-            </div>
-            <p>
-              A full-stack marketplace platform with JWT authentication, listing
-              management, search, categories, seller chat, profiles, and a
-              modern dark glassmorphism UI.
-            </p>
-            <div class="chips compact">
-              <span>Java</span>
-              <span>Spring Boot</span>
-              <span>JWT</span>
-              <span>React</span>
-              <span>PostgreSQL</span>
-            </div>
-            <a class="repo-link" href="https://github.com/Vatsa285/Easy-trade" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          </article>
+      <section id="projects" aria-labelledby="work-title">
+        <div class="gallery-head">
+          <h2 id="work-title">Selected projects<span>.</span></h2>
+          <div class="gallery-controls" hidden>
+            <span class="counter" aria-live="polite">01 / 07</span>
+            <button aria-label="Previous project" aria-controls="gallery" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+            <button aria-label="Next project" aria-controls="gallery"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
           </div>
         </div>
+        <div id="gallery" class="project-stage" tabindex="0" role="region" aria-label="Projects. Swipe or use left and right arrow keys.">
+          <article class="project" aria-label="1 of 7">
+            <div class="preview face" aria-hidden="true">
+              <svg viewBox="0 0 320 240">
+                <path d="M68 65V29h36m112 0h36v36m0 108v36h-36m-112 0H68v-36" stroke="#fe8250" stroke-width="4"/>
+                <path d="M101 110Q94 43 160 42T219 110L212 158 183 190 160 199 137 190 108 158Z" fill="#2f413b"/>
+                <path d="M101 110l27-39 32-29 32 29 27 39-21 24 14 24-35 8 6 24-23-9-23 9 6-24-35-8 14-24Z M128 71l32 22 32-22M122 134l38-41 38 41-38 13-38-13 21 32 17-19 17 19 21-32M143 166l17 15 17-15M160 93v54" opacity=".52"/>
+                <path d="M118 110h24m36 0h24m-57 57h30" stroke-width="5"/>
+                <g fill="#ff8151" stroke="none"><circle cx="160" cy="93" r="4"/><circle cx="122" cy="134" r="4"/><circle cx="198" cy="134" r="4"/><circle cx="160" cy="147" r="4"/></g>
+                <path class="scan" d="M52 120h216" stroke="#ff7840" stroke-width="4"/>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <div class="project-top">
+                <span class="project-tag">AI / Computer Vision</span>
+                <h3>Deepfake Detection</h3>
+              </div>
+              <p>
+                Built an end-to-end deepfake detection system using EfficientNet-B2
+                and YOLOv10L-Face for frame-level binary classification, reaching an
+                AUC of 0.9503 on FaceForensics++.
+              </p>
+              <div class="chips compact">
+                <span>Python</span>
+                <span>PyTorch</span>
+                <span>OpenCV</span>
+                <span>FFmpeg</span>
+                <span>scikit-learn</span>
+              </div>
+              <a class="repo-link" aria-label="View Deepfake Detection on GitHub" href="https://github.com/Vatsa285/Deepfake-Detection" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+            </div>
+          </article>
+          <article class="project" aria-label="2 of 7">
+            <div class="preview voice" aria-hidden="true">
+              <div class="wave">
+                <i style="--size:7%;--delay:-0.00s"></i>
+                <i style="--size:12%;--delay:-0.17s"></i>
+                <i style="--size:20%;--delay:-0.34s"></i>
+                <i style="--size:15%;--delay:-0.51s"></i>
+                <i style="--size:32%;--delay:-0.68s"></i>
+                <i style="--size:45%;--delay:-0.85s"></i>
+                <i style="--size:25%;--delay:-1.02s"></i>
+                <i style="--size:15%;--delay:-1.19s"></i>
+                <i style="--size:25%;--delay:-1.36s"></i>
+                <i style="--size:58%;--delay:-1.53s"></i>
+                <i style="--size:72%;--delay:-1.70s"></i>
+                <i style="--size:46%;--delay:-1.87s"></i>
+                <i style="--size:35%;--delay:-2.04s"></i>
+                <i style="--size:55%;--delay:-2.21s"></i>
+                <i style="--size:25%;--delay:-2.38s"></i>
+                <i style="--size:11%;--delay:-2.55s"></i>
+                <i style="--size:35%;--delay:-2.72s"></i>
+                <i style="--size:47%;--delay:-2.89s"></i>
+                <i style="--size:23%;--delay:-3.06s"></i>
+                <i style="--size:17%;--delay:-3.23s"></i>
+                <i style="--size:12%;--delay:-3.40s"></i>
+                <i style="--size:7%;--delay:-3.57s"></i>
+              </div>
+            </div>
+            <div class="project-copy">
+              <div class="project-top">
+                <span class="project-tag">Full Stack / AI</span>
+                <h3>Live Emotion Detection Using AI</h3>
+              </div>
+              <p>
+                Developed a full-stack speech emotion recognition app with a
+                FastAPI backend and React frontend for browser-based audio
+                recording and confidence-scored predictions.
+              </p>
+              <div class="chips compact">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>React</span>
+                <span>Wav2Vec2</span>
+              </div>
+              <a class="repo-link" aria-label="View Live Emotion Detection Using AI on GitHub" href="https://github.com/Vatsa285/Emotion-Detection" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+            </div>
+          </article>
+          <article class="project" aria-label="3 of 7">
+            <div class="preview paper" aria-hidden="true">
+              <svg viewBox="0 0 320 240">
+                <g fill="#fffaf0" stroke-width="3">
+                  <rect x="82" y="31" width="134" height="175" rx="7" transform="rotate(-10 149 118)" fill="#f9a376"/>
+                  <rect x="92" y="33" width="134" height="175" rx="7"/>
+                </g>
+                <path d="M111 95h94m-94 12h64m-64 49h94m-94 12h82m-82 12h40" stroke="#928c81" stroke-width="5"/>
+                <path d="M111 66h86m-86 66h57" stroke-width="9"/>
+                <g class="extract" stroke="#ec5220">
+                  <rect x="101" y="50" width="108" height="30" rx="2"/>
+                  <rect x="101" y="119" width="79" height="25" rx="2"/>
+                  <path d="M209 65h45m-74 67h74"/>
+                  <text x="260" y="71">H1</text><text x="260" y="138">H2</text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <div class="project-top">
+                <span class="project-tag">Automation</span>
+                <h3>Heading and Title Extraction from PDF</h3>
+              </div>
+              <p>
+                Built a Dockerized tool to extract titles and hierarchical headings
+                (H1-H3) from PDFs using font-based heuristics and layout analysis.
+              </p>
+              <div class="chips compact">
+                <span>Python</span>
+                <span>PyMuPDF</span>
+                <span>Docker</span>
+              </div>
+              <a class="repo-link" aria-label="View Heading and Title Extraction from PDF on GitHub" href="https://github.com/SuchitKS/adobe-hackathon-challenge-1a" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+            </div>
+          </article>
+          <article class="project" aria-label="4 of 7">
+            <div class="preview market" aria-hidden="true">
+              <svg viewBox="0 0 320 240" stroke-width="3.5">
+                <path d="M70 182h180" stroke-width="6"/>
+                <rect x="82" y="80" width="156" height="100" fill="#fff6dd"/>
+                <path d="M97 179v-63h39v63m16-63h69v46h-69z" fill="#97bbc1"/>
+                <path d="M168 141l13-13m-6 21 21-21" stroke="white"/>
+                <path d="M89 53h142l19 34q-18 31-36 0-18 31-36 0-18 31-36 0-18 31-36 0-18 31-36 0Z" fill="#ff7040"/>
+                <path d="M118 54l-12 33q18 31 36 0l5-33m55 0 12 33q-18 31-36 0l-5-33" fill="#fff6dd"/>
+                <g class="bag"><path d="M206 144h47l6 51h-59Z" fill="#ffd05e"/><path d="M219 152v-13a11 11 0 0 1 22 0v13"/></g>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <div class="project-top">
+                <span class="project-tag">Marketplace</span>
+                <h3>Easy Trade</h3>
+              </div>
+              <p>
+                A full-stack marketplace platform with JWT authentication, listing
+                management, search, categories, seller chat, profiles, and a
+                modern dark glassmorphism UI.
+              </p>
+              <div class="chips compact">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>JWT</span>
+                <span>React</span>
+                <span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a class="repo-link live-link" aria-label="Open Easy Trade live site" href="https://easytrade-frontend.onrender.com/" target="_blank" rel="noreferrer">Live site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+                <a class="repo-link" aria-label="View Easy Trade on GitHub" href="https://github.com/Vatsa285/Easy-trade" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project" aria-label="5 of 7">
+            <div class="preview radio" aria-hidden="true">
+              <svg viewBox="0 0 360 240">
+                <defs>
+                  <g id="device" stroke-width="3">
+                    <rect x="0" y="61" width="66" height="122" rx="12" fill="#ffeccc"/>
+                    <rect x="7" y="70" width="52" height="103" rx="6" fill="#252723"/>
+                    <path d="M27 76h12" stroke="#ffeccc"/>
+                    <path d="M15 104h36v21H29l-9 7v-7h-5z" fill="#ff7843"/>
+                    <path d="M23 112h20m-20 6h10"/>
+                    <path d="M83 119V54" stroke-width="7"/>
+                    <rect x="65" y="111" width="36" height="67" rx="4" fill="#598b78"/>
+                    <rect x="71" y="119" width="24" height="27" rx="2" fill="#ede8d6"/>
+                    <path d="M72 152v12m7-12v12m7-12v12m7-12v12" stroke="#ffeccc"/>
+                    <path d="M73 50q-15 10 0 20m20 0q15-10 0-20" stroke="#ff723e"/>
+                  </g>
+                </defs>
+                <use href="#device" x="20"/>
+                <use href="#device" transform="translate(340 0) scale(-1 1)"/>
+                <path d="M128 60h104" stroke="#73563f" stroke-dasharray="2 6"/>
+                <g class="envelope">
+                  <rect x="164" y="49" width="32" height="22" rx="3" fill="#ff7843"/>
+                  <path d="M165 50l15 12 15-12"/>
+                </g>
+                <text x="180" y="105" text-anchor="middle">LoRa</text>
+                <text x="180" y="211" text-anchor="middle">ESP32</text>
+                <path d="M103 181v25h40m114-25v25h-40"/>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <span class="project-tag">Embedded systems / IoT</span>
+              <h3>Long-Range Communication</h3>
+              <p>What if your phone has no signal? I built a messaging network that connects phones to ESP32 radios over Bluetooth. Encrypted messages hop between LoRa nodes, even without internet or a central gateway.</p>
+              <div class="chips">
+                <span>ESP32-S3</span><span>LoRa</span><span>BLE</span><span>AES-128-GCM</span>
+              </div>
+              <a class="repo-link" aria-label="View Long-Range Communication on GitHub" href="https://github.com/Vatsa285/LongRange-Communication" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+            </div>
+          </article>
+          <article class="project" aria-label="6 of 7">
+            <div class="preview notebook" aria-hidden="true">
+              <span>3x + 6 = 18</span>
+              <span class="mistake">3x = 18 + 6</span>
+              <span class="hint">Check the sign!</span>
+            </div>
+            <div class="project-copy">
+              <div class="project-top">
+                <span class="project-tag">AI / Education</span>
+                <h3>AnkhaBodha</h3>
+              </div>
+              <p>Photograph a page of handwritten maths and the tutor highlights the first incorrect step. It rechecks each correction and offers hints in English, Hindi or Hinglish.</p>
+              <div class="chips"><span>Python</span><span>Handwriting recognition</span></div>
+              <a class="repo-link" aria-label="View AnkhaBodha on GitHub" href="https://github.com/Vatsa285/Maths-ai-tutor" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+            </div>
+          </article>
+          <article class="project" aria-label="7 of 7">
+            <div class="preview transfer" aria-hidden="true">
+              <svg viewBox="0 0 40 36"><path d="M2 2h36v32H2zM2 10h36M7 6h2m4 0h2M20 28V16m-5 5 5-5 5 5"/></svg>
+              <span class="wire"><i></i><i></i><i></i></span>
+              <svg viewBox="0 0 40 36"><path d="M2 2h36v32H2zM2 10h36M7 6h2m4 0h2M20 16v12m-5-5 5 5 5-5"/></svg>
+            </div>
+            <div class="project-copy">
+              <div class="project-top">
+                <span class="project-tag">Networking / Web</span>
+                <h3>P2P FileShare</h3>
+              </div>
+              <p>Share a room link to transfer files directly between browsers. WebRTC carries the files without server storage, while both sides can track progress, transfer speed and time remaining.</p>
+              <div class="chips"><span>WebRTC</span><span>React</span><span>Node.js</span><span>Socket.IO</span></div>
+              <div class="project-links">
+                <a class="repo-link live-link" aria-label="Open P2P FileShare live site" href="https://p2-p-file-sharing-kappa.vercel.app/" target="_blank" rel="noreferrer">Live site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+                <a class="repo-link" aria-label="View P2P FileShare on GitHub" href="https://github.com/Vatsa285/P2P-File-sharing" target="_blank" rel="noreferrer">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="track" aria-hidden="true"></div>
       </section>
       <section id="skills"><h2>Skills<span>.</span></h2>
           <div class="skills-group">
@@ -198,7 +351,6 @@
         <h2>Let's talk<span>.</span></h2>
         <div class="contacts">
           <a href="mailto:shreevatsauppalli@gmail.com">shreevatsauppalli@gmail.com <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-          <a href="tel:+919945660672">+91 9945660672 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           <a href="https://github.com/Vatsa285" target="_blank" rel="noreferrer">GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           <a href="https://www.linkedin.com/in/shreevatsa-g-uppalli/" target="_blank" rel="noreferrer">LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
