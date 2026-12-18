@@ -12,14 +12,12 @@ const [previous, next] = controls.querySelectorAll('button');
 const counter = controls.querySelector('.counter');
 const track = document.querySelector('.track');
 
-if ('IntersectionObserver' in window && motion.matches) {
+if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
+      entry.target.classList.toggle('visible', entry.isIntersecting);
     }
-  }, { rootMargin: '0px 0px -5%' });
+  });
 
   document.querySelectorAll('h2, .stats > div, .skills-group > div, .timeline-item, .contacts').forEach(item => {
     const order = [...item.parentElement.children].indexOf(item);
@@ -160,10 +158,12 @@ gallery.addEventListener('lostpointercapture', () => {
 if ('IntersectionObserver' in window) {
   const scenes = new IntersectionObserver(entries => {
     for (const entry of entries) {
-      entry.target.closest('.project').classList.toggle('visible', entry.intersectionRatio >= .45);
+      entry.target.closest('.project').classList.toggle('visible', entry.isIntersecting);
     }
-  }, {threshold:.45});
+  });
   cards.forEach(card => scenes.observe(card.querySelector('.preview')));
+} else {
+  cards.forEach(card => card.classList.add('visible'));
 }
 gallery.addEventListener('scroll', queueGallery, {passive:true});
 window.addEventListener('resize', queueGallery);

@@ -165,9 +165,9 @@ header::after {
   .hero-copy p { animation-delay:.16s }
   .hero-copy .actions { animation-delay:.24s }
   .computer { animation:boot .85s .18s backwards }
-  .project.visible .mistake::after { animation:mark .65s .55s backwards }
-  .project.visible .hint { animation:boot .5s 1.15s backwards }
-  .project.visible .wire i { animation:send 1.6s .35s 2 backwards }
+  .project.visible .mistake::after { animation:mark 4.8s infinite }
+  .project.visible .hint { animation:hint 4.8s infinite }
+  .project.visible .wire i { animation:send 2.2s .35s infinite backwards }
   .project.visible .wire i:nth-child(2) { animation-delay:.65s }
   .project.visible .wire i:nth-child(3) { animation-delay:.95s }
 
@@ -178,8 +178,12 @@ header::after {
     from { opacity:0; transform:translateY(18px) }
   }
   @keyframes mark {
-    from { clip-path:inset(0 100% 0 0) }
-    to { clip-path:inset(0) }
+    0%,100% { clip-path:inset(0 100% 0 0) }
+    22%,88% { clip-path:inset(0) }
+  }
+  @keyframes hint {
+    0%,20%,100% { opacity:0; translate:0 6px }
+    32%,86% { opacity:1; translate:0 0 }
   }
   @keyframes send {
     0% { left:0; opacity:0 }
@@ -296,11 +300,11 @@ header::after {
   }
   .project:focus-within { opacity:1 }
   .preview > svg:only-child { translate:var(--pan,0%) 0 }
-  .visible .scan { animation:scan 1.3s ease-in-out alternate 3 }
-  .visible .wave i { animation:beat .7s var(--delay) alternate 6 ease-in-out }
-  .visible .bag { animation:bounce 1s ease-in-out 4 }
-  .visible .extract { animation:mark 1.6s ease-in-out alternate 3 }
-  .visible .envelope { animation:signal 1.55s linear 3 }
+  .visible .scan { animation:scan 1.6s ease-in-out alternate infinite }
+  .visible .wave i { animation:beat .7s var(--delay) alternate infinite ease-in-out }
+  .visible .bag { animation:bounce 1.8s ease-in-out infinite }
+  .visible .extract { animation:mark 3.2s ease-in-out infinite }
+  .visible .envelope { animation:signal 1.9s linear infinite }
   .stats .reveal, .skills-group .reveal { transition-delay:var(--delay) }
   h2.reveal { clip-path:inset(0 100% 0 0); transition:clip-path .8s,transform .6s,opacity .5s }
   h2.visible { clip-path:inset(-10% -5%) }
